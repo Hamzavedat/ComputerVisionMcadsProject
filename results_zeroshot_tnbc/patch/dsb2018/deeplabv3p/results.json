@@ -1,0 +1,28 @@
+{
+  "source_dataset": "dsb2018",
+  "target_dataset": "tnbc",
+  "train_protocol": "patch",
+  "model": "deeplabv3p",
+  "encoder": "resnet18",
+  "checkpoint": "C:\\Users\\hamza\\OneDrive\\Desktop\\bilgisayarla görme\\proje\\results_final_patch\\dsb2018\\deeplabv3p\\best_model.pth",
+  "eval_protocol": "patch_tiling_256_stride_128_overlap_average",
+  "threshold": 0.5,
+  "metrics": {
+    "IoU": 0.5142609063774974,
+    "Dice": 0.6706356221184876,
+    "Precision": 0.7021214279993392,
+    "Recall": 0.6779178299210933,
+    "FOR": 0.04366030474431515,
+    "HD95": 40.009668808716675,
+    "ASD": 8.269570880479126
+  },
+  "std": {
+    "IoU": 0.11567502084808505,
+    "Dice": 0.11352958425685758,
+    "Precision": 0.15950376330657218,
+    "Recall": 0.14031375334896973,
+    "FOR": 0.03493880408286862,
+    "HD95": 57.66618702089915,
+    "ASD": 12.253627213962348
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "source_dataset": "em",
+  "target_dataset": "tnbc",
+  "train_protocol": "patch",
+  "model": "unet",
+  "encoder": "resnet18",
+  "checkpoint": "C:\\Users\\hamza\\OneDrive\\Desktop\\bilgisayarla görme\\proje\\results_final_patch\\em\\unet\\best_model.pth",
+  "eval_protocol": "patch_tiling_256_stride_128_overlap_average",
+  "threshold": 0.5,
+  "metrics": {
+    "IoU": 0.00013163425035039275,
+    "Dice": 0.0002616115549057518,
+    "Precision": 0.9509447038152956,
+    "Recall": 0.00013232764694715883,
+    "FOR": 0.12476303028973704,
+    "HD95": 48.42853749429456,
+    "ASD": 15.79140743993986
+  },
+  "std": {
+    "IoU": 0.000903573084197441,
+    "Dice": 0.0017955518873086817,
+    "Precision": 0.2041898472155811,
+    "Recall": 0.000908426364270183,
+    "FOR": 0.08977684527083148,
+    "HD95": 146.86811339373472,
+    "ASD": 49.13546869983652
+  }
+}

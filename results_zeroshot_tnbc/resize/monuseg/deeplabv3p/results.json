@@ -1,0 +1,28 @@
+{
+  "source_dataset": "monuseg",
+  "target_dataset": "tnbc",
+  "train_protocol": "resize",
+  "model": "deeplabv3p",
+  "encoder": "resnet18",
+  "checkpoint": "C:\\Users\\hamza\\OneDrive\\Desktop\\bilgisayarla görme\\proje\\results_final_resize\\monuseg\\deeplabv3p\\best_model.pth",
+  "eval_protocol": "resize_square_256_restore_original",
+  "threshold": 0.5,
+  "metrics": {
+    "IoU": 0.452373174668834,
+    "Dice": 0.618200224372837,
+    "Precision": 0.7340817782302709,
+    "Recall": 0.5565448390233056,
+    "FOR": 0.06195845665394059,
+    "HD95": 36.503721352554436,
+    "ASD": 7.48099886279892
+  },
+  "std": {
+    "IoU": 0.08367628490118136,
+    "Dice": 0.08254522964033106,
+    "Precision": 0.10026210999149103,
+    "Recall": 0.12510865938083987,
+    "FOR": 0.044338426475221036,
+    "HD95": 53.84295879641929,
+    "ASD": 7.721518572846262
+  }
+}

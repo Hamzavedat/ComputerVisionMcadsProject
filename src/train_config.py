@@ -1,0 +1,35 @@
+"""Main training settings."""
+
+MODEL_LIST = ["unet", "unetpp", "deeplabv3p"]
+
+ENCODER = "resnet18"
+
+DATASET = "em"
+DATASET_LIST = ["monuseg", "dsb2018", "em"]
+DATA_DIR = None
+SAVE_DIR = "results_final"
+AUTO_PROTOCOL_SAVE_DIR = True
+
+EPOCHS = 150
+BATCH_SIZE = 32
+LR = 1e-4
+WEIGHT_DECAY = 1e-4
+PATIENCE = 30
+EVAL_EVERY = 5
+EVAL_FIRST_EPOCHS = 1
+
+PATCH_TRAIN = False
+PATCH_SIZE = 256
+PATCH_STRIDE = 128
+MIN_FOREGROUND_RATIO = 0.01
+VAL_SPLIT = 0.15
+VAL_SEED = 42
+
+THRESHOLD = 0.5
+
+DEVICE = "cuda"
+NUM_WORKERS = 4
+AMP = True
+CACHE_DATA = True
+PERSISTENT_WORKERS = True
+PREFETCH_FACTOR = 4

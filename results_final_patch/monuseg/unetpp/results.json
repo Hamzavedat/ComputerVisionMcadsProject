@@ -1,0 +1,34 @@
+{
+  "model": "unetpp",
+  "dataset": "monuseg",
+  "encoder": "resnet18",
+  "best_epoch": 50,
+  "train_protocol": "patch",
+  "eval_protocol": "direct_full_image_no_patch",
+  "metrics": {
+    "IoU": 0.7023645020073597,
+    "Dice": 0.8245990193342178,
+    "Precision": 0.8071865285620865,
+    "Recall": 0.8462862033511309,
+    "FOR": 0.04361625320608279,
+    "HD95": 9.848234366327429,
+    "ASD": 2.5587865474915206
+  },
+  "std": {
+    "IoU": 0.03729562703191515,
+    "Dice": 0.025770476566184884,
+    "Precision": 0.03994990849470883,
+    "Recall": 0.050186439540177714,
+    "FOR": 0.020038811885406592,
+    "HD95": 3.2860301507444616,
+    "ASD": 0.45759487723103953
+  },
+  "training_params": {
+    "epochs": 150,
+    "batch_size": 32,
+    "lr": 0.0001,
+    "patch_size": 256,
+    "patch_stride": 128,
+    "min_foreground_ratio": 0.01
+  }
+}

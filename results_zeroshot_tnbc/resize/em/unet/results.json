@@ -1,0 +1,28 @@
+{
+  "source_dataset": "em",
+  "target_dataset": "tnbc",
+  "train_protocol": "resize",
+  "model": "unet",
+  "encoder": "resnet18",
+  "checkpoint": "C:\\Users\\hamza\\OneDrive\\Desktop\\bilgisayarla görme\\proje\\results_final_resize\\em\\unet\\best_model.pth",
+  "eval_protocol": "resize_keep_aspect_no_padding_restore_original",
+  "threshold": 0.5,
+  "metrics": {
+    "IoU": 0.0328704781426127,
+    "Dice": 0.05982059739455042,
+    "Precision": 0.8342955494467081,
+    "Recall": 0.03464493043692704,
+    "FOR": 0.12198774072753991,
+    "HD95": 208.4726486581725,
+    "ASD": 56.070859079353234
+  },
+  "std": {
+    "IoU": 0.04857390254682427,
+    "Dice": 0.0816364117181143,
+    "Precision": 0.2486857611762307,
+    "Recall": 0.05480510576378466,
+    "FOR": 0.08854567150592253,
+    "HD95": 120.6044361847869,
+    "ASD": 37.53845861865622
+  }
+}

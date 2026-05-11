@@ -1,0 +1,28 @@
+{
+  "source_dataset": "dsb2018",
+  "target_dataset": "tnbc",
+  "train_protocol": "patch",
+  "model": "unet",
+  "encoder": "resnet18",
+  "checkpoint": "C:\\Users\\hamza\\OneDrive\\Desktop\\bilgisayarla görme\\proje\\results_final_patch\\dsb2018\\unet\\best_model.pth",
+  "eval_protocol": "patch_tiling_256_stride_128_overlap_average",
+  "threshold": 0.5,
+  "metrics": {
+    "IoU": 0.5327417698675184,
+    "Dice": 0.6840728257091268,
+    "Precision": 0.7239810085657372,
+    "Recall": 0.6792868622689511,
+    "FOR": 0.0438834626500599,
+    "HD95": 41.07255838545337,
+    "ASD": 9.99558738557364
+  },
+  "std": {
+    "IoU": 0.1322188327691485,
+    "Dice": 0.13009354057257702,
+    "Precision": 0.1415125466828177,
+    "Recall": 0.17119674144629515,
+    "FOR": 0.038434303351036876,
+    "HD95": 56.18341085129645,
+    "ASD": 21.879819179210273
+  }
+}

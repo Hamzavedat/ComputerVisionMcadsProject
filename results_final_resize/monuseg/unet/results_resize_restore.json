@@ -1,0 +1,26 @@
+{
+  "model": "unet",
+  "dataset": "monuseg",
+  "encoder": "resnet18",
+  "checkpoint": "C:\\Users\\hamza\\OneDrive\\Desktop\\bilgisayarla görme\\proje\\results_final_resize\\monuseg\\unet\\best_model.pth",
+  "eval_protocol": "em_keep_aspect_no_pad_else_resize_keep_aspect_padding_restore_original",
+  "threshold": 0.5,
+  "metrics": {
+    "IoU": 0.5019062648794433,
+    "Dice": 0.6652286242179082,
+    "Precision": 0.5383787559412737,
+    "Recall": 0.9015949401575118,
+    "FOR": 0.03523700467809736,
+    "HD95": 20.454779963572168,
+    "ASD": 5.726989614776929
+  },
+  "std": {
+    "IoU": 0.0704306919161149,
+    "Dice": 0.06694816840432351,
+    "Precision": 0.09683212175676446,
+    "Recall": 0.057968505685277116,
+    "FOR": 0.02514535873478269,
+    "HD95": 9.162920904329011,
+    "ASD": 1.9759360104670098
+  }
+}

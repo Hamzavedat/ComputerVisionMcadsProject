@@ -1,0 +1,34 @@
+{
+  "model": "deeplabv3p",
+  "dataset": "dsb2018",
+  "encoder": "resnet18",
+  "best_epoch": 140,
+  "train_protocol": "resize",
+  "eval_protocol": "direct_full_image_no_patch",
+  "metrics": {
+    "IoU": 0.7695342873025545,
+    "Dice": 0.8496631732459304,
+    "Precision": 0.8820892958066312,
+    "Recall": 0.8519198475290056,
+    "FOR": 0.018914151563005892,
+    "HD95": 22.566367468254864,
+    "ASD": 5.477504347764656
+  },
+  "std": {
+    "IoU": 0.1896450873299549,
+    "Dice": 0.1910369927128917,
+    "Precision": 0.11187894572896695,
+    "Recall": 0.19990325966074313,
+    "FOR": 0.021180191302955717,
+    "HD95": 77.32470688434782,
+    "ASD": 18.43319654238675
+  },
+  "training_params": {
+    "epochs": 150,
+    "batch_size": 32,
+    "lr": 0.0001,
+    "patch_size": 256,
+    "patch_stride": 128,
+    "min_foreground_ratio": 0.01
+  }
+}

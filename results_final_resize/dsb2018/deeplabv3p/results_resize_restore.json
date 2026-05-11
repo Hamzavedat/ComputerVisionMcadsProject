@@ -1,0 +1,26 @@
+{
+  "model": "deeplabv3p",
+  "dataset": "dsb2018",
+  "encoder": "resnet18",
+  "checkpoint": "C:\\Users\\hamza\\OneDrive\\Desktop\\bilgisayarla görme\\proje\\results_final_resize\\dsb2018\\deeplabv3p\\best_model.pth",
+  "eval_protocol": "em_keep_aspect_no_pad_else_resize_keep_aspect_padding_restore_original",
+  "threshold": 0.5,
+  "metrics": {
+    "IoU": 0.7570815487287679,
+    "Dice": 0.8420956302245456,
+    "Precision": 0.8759535298205597,
+    "Recall": 0.8407597692268218,
+    "FOR": 0.022323488599835076,
+    "HD95": 21.051757331589013,
+    "ASD": 4.370919627045362
+  },
+  "std": {
+    "IoU": 0.19183297457441126,
+    "Dice": 0.18272406088104642,
+    "Precision": 0.09308948738538275,
+    "Recall": 0.20157781837726896,
+    "FOR": 0.025052708564601994,
+    "HD95": 57.93785356666314,
+    "ASD": 10.442522898907336
+  }
+}

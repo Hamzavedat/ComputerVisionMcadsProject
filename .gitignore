@@ -1,0 +1,34 @@
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+
+# Local environments
+.venv/
+venv/
+env/
+
+# IDE / OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Datasets and downloaded caches
+data/
+
+# Large model checkpoints
+*.pth
+*.pt
+*.ckpt
+
+# Report and presentation artifacts
+report/
+*.pdf
+*.docx
+*.ppt
+*.pptx
+
+# Local prediction outputs
+single_image_result/

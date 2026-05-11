@@ -1,0 +1,28 @@
+{
+  "source_dataset": "monuseg",
+  "target_dataset": "tnbc",
+  "train_protocol": "resize",
+  "model": "unetpp",
+  "encoder": "resnet18",
+  "checkpoint": "C:\\Users\\hamza\\OneDrive\\Desktop\\bilgisayarla görme\\proje\\results_final_resize\\monuseg\\unetpp\\best_model.pth",
+  "eval_protocol": "resize_square_256_restore_original",
+  "threshold": 0.5,
+  "metrics": {
+    "IoU": 0.566567363164064,
+    "Dice": 0.7200620514711715,
+    "Precision": 0.7693427400220486,
+    "Recall": 0.691846258711524,
+    "FOR": 0.0487817971378223,
+    "HD95": 31.965950987310944,
+    "ASD": 6.191536210763818
+  },
+  "std": {
+    "IoU": 0.07770957873281534,
+    "Dice": 0.06586150948407841,
+    "Precision": 0.09695540787809485,
+    "Recall": 0.10233944235820465,
+    "FOR": 0.04122398693551844,
+    "HD95": 44.70138901644326,
+    "ASD": 6.203807248116888
+  }
+}

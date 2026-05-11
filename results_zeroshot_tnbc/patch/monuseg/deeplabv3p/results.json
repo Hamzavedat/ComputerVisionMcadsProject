@@ -1,0 +1,28 @@
+{
+  "source_dataset": "monuseg",
+  "target_dataset": "tnbc",
+  "train_protocol": "patch",
+  "model": "deeplabv3p",
+  "encoder": "resnet18",
+  "checkpoint": "C:\\Users\\hamza\\OneDrive\\Desktop\\bilgisayarla görme\\proje\\results_final_patch\\monuseg\\deeplabv3p\\best_model.pth",
+  "eval_protocol": "patch_tiling_256_stride_128_overlap_average",
+  "threshold": 0.5,
+  "metrics": {
+    "IoU": 0.5850969588925294,
+    "Dice": 0.7272420783571004,
+    "Precision": 0.8850549412887048,
+    "Recall": 0.6465792985422384,
+    "FOR": 0.04047350549077664,
+    "HD95": 31.172201302686716,
+    "ASD": 5.810033581491994
+  },
+  "std": {
+    "IoU": 0.13459108985864707,
+    "Dice": 0.13116349764941795,
+    "Precision": 0.06734084822097887,
+    "Recall": 0.16673230813773426,
+    "FOR": 0.027198288788460312,
+    "HD95": 49.984531675751164,
+    "ASD": 8.351789693185168
+  }
+}
